@@ -1,0 +1,6 @@
+{
+  "name": "Mugen Prints",
+  "description": "Uma plataforma completa para adicionar, organizar e gerenciar seus cursos e assistir aos seus vídeos das redes sociais integrados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
